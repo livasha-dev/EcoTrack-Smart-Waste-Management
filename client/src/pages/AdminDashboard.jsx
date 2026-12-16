@@ -1,4 +1,4 @@
-
+import API_URL from "../api";
 import { useEffect, useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import axios from "axios";
@@ -32,7 +32,7 @@ function AdminDashboard() {
 
     try {
       const response = await axios.get(
-        "http://localhost:5000/api/reports",
+        `${API_URL}/api/reports`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -58,7 +58,7 @@ function AdminDashboard() {
   const updateStatus = async (id, status) => {
     try {
       await axios.put(
-        `http://localhost:5000/api/reports/${id}`,
+        `${API_URL}/api/reports/${id}`,
         { status },
         {
           headers: {

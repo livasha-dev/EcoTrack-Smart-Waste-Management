@@ -1,4 +1,4 @@
-
+import API_URL from "../api";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -30,7 +30,7 @@ function ReportGarbage() {
       const token = localStorage.getItem("token");
 
       const response = await axios.post(
-        "http://localhost:5000/api/reports",
+        `${API_URL}/api/reports`,
         formData,
         { headers: { Authorization: `Bearer ${token}` } }
       );

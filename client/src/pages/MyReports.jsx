@@ -1,4 +1,4 @@
-
+import API_URL from "../api";
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -15,7 +15,7 @@ function MyReports() {
       try {
         const token = localStorage.getItem("token");
         const response = await axios.get(
-          "http://localhost:5000/api/reports/my-reports",
+          `${API_URL}/api/reports/my-reports`,
           { headers: { Authorization: `Bearer ${token}` } }
         );
         setReports(response.data.reports || response.data);
