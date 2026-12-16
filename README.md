@@ -67,7 +67,7 @@ Smart-Waste-Management/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/livasha-dev/EcoTrack-Smart-Waste-Management.git
 cd Smart-Waste-Management
 ```
 
