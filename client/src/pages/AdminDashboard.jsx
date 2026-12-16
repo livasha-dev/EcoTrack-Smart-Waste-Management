@@ -93,7 +93,7 @@ function AdminDashboard() {
 
     try {
       await axios.delete(
-        `http://localhost:5000/api/reports/${id}`,
+        `${API_URL}/api/reports/${id}`,
         {
           headers: {
             Authorization: `Bearer ${token}`
